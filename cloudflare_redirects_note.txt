@@ -1,0 +1,1 @@
+After static export, Cloudflare Pages can serve each route from its folder's index.html. Keep trailing slashes in links. If you want extensionless URLs, configure Cloudflare Pages redirects separately.
