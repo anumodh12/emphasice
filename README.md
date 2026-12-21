@@ -47,3 +47,10 @@ Event names, fees/prizes and coordinator contacts are based on the supplied post
 - Full-screen animated particle atmosphere and cinematic vignette depth.
 - Sweeping light effect, layered glass event cards, hover lift and glow.
 - Native canvas animation; no heavy 3D package or backend dependency.
+
+## V7 logo and visual refinement
+- Uses the exact supplied transparent eMPHaSICCE logo artwork for intro, navigation and footer.
+- Fixes logo static asset 404 by including it in Django and exported static asset paths.
+- Removes background scan lines and rotating/canvas sweep animation.
+- Adds soft cinematic aura, metallic logo reveal, elegant hover motion and layered crimson atmosphere.
+- Static export pages updated and cache-busted to V7.

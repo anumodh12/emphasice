@@ -113,3 +113,29 @@ html{scroll-behavior:smooth}
 @keyframes cinemaSweep{to{transform:rotate(360deg)}}
 @media(max-width:700px){.nav-logo{width:115px;max-height:34px}.curtain-mark span{letter-spacing:3px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
+
+/* V7 premium polish: exact supplied logo artwork, no background scanning */
+.intro-lines,#cinemaCanvas,.hero:after{display:none!important;animation:none!important}
+.intro-overlay{background:radial-gradient(ellipse at 50% 42%,#251014 0%,#0b080a 36%,#030304 78%)!important;overflow:hidden}
+.intro-overlay:before{content:"";position:absolute;width:min(78vw,900px);aspect-ratio:1;left:50%;top:45%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#b51a3020 0%,#9b10200c 42%,transparent 70%);animation:introAura 5s ease-in-out infinite alternate;pointer-events:none}
+.intro-core{position:relative;z-index:2;width:min(88vw,850px);display:flex;align-items:center;flex-direction:column;gap:20px}
+.intro-logo-art{display:block;width:min(88vw,760px);height:auto;object-fit:contain;opacity:0;transform:translateY(24px) scale(.94);filter:drop-shadow(0 0 18px #ffffff18) drop-shadow(0 0 35px #d7193325);animation:logoArrival 1.5s cubic-bezier(.16,1,.3,1) .25s forwards,logoGlow 4.5s ease-in-out 1.8s infinite alternate}
+.intro-kicker{letter-spacing:.32em!important;color:#b6aeb3!important}
+.intro-progress{width:min(260px,55vw);margin-top:18px!important;background:#ffffff18!important}
+.intro-progress i{background:linear-gradient(90deg,#7f0d20,#f52b4a,#f7d8de)!important;box-shadow:0 0 16px #ed233977}
+.curtain-mark img{width:min(78vw,720px);filter:drop-shadow(0 0 18px #ffffff16) drop-shadow(0 0 30px #c91b2d1a)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-logo-art{width:clamp(115px,14vw,170px);height:auto;object-fit:contain;display:block}
+.brand small{display:block;white-space:nowrap}
+.footer-logo-art{width:min(310px,70vw);height:auto;object-fit:contain;filter:drop-shadow(0 0 14px #ffffff10)}
+.hero{background-image:radial-gradient(ellipse at 82% 32%,#65101d28 0%,transparent 34%),radial-gradient(ellipse at 18% 78%,#ffffff04 0%,transparent 35%)}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 78% 28%,#e52b4510 0 1px,transparent 2px),radial-gradient(circle at 65% 62%,#f3dce20b 0 1px,transparent 2px);background-size:180px 160px,240px 210px;opacity:.65}
+.event-tile{transition:transform .55s cubic-bezier(.2,.8,.2,1),border-color .45s,box-shadow .45s!important}
+.event-tile:hover{transform:translateY(-8px) scale(1.012)!important}
+.nav{backdrop-filter:blur(18px);background:#080809d9}
+.page-curtain{background:radial-gradient(ellipse at center,#260b11 0%,#050506 65%)}
+@keyframes logoArrival{to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes logoGlow{from{filter:drop-shadow(0 0 15px #ffffff12) drop-shadow(0 0 22px #d7193315)}to{filter:drop-shadow(0 0 24px #ffffff28) drop-shadow(0 0 42px #d7193330)}}
+@keyframes introAura{from{opacity:.45;transform:translate(-50%,-50%) scale(.9)}to{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+@media(max-width:650px){.intro-core{gap:16px}.intro-logo-art{width:90vw}.brand-logo-art{width:115px}.brand small{font-size:8px;letter-spacing:2px}.footer-logo-art{width:240px}}
+@media(prefers-reduced-motion:reduce){.intro-logo-art,.intro-overlay:before{animation:none;opacity:1;transform:none}}
