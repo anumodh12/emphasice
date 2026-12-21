@@ -1,0 +1,5 @@
+Homepage headline is wired to Asia Otasi Usual via:
+fest/static/fonts/AsiaOtasiUsual.woff2
+
+The font is a commercial typeface by Maulana Creative. The font file is not bundled in this ZIP because its webfont license is not included. Obtain a licensed webfont copy, convert to WOFF2 if necessary, and place it at the path above. Until then the title uses the Bangers/cursive fallback stack (Bangers may load from the existing Google Fonts link if configured).
+Official font page: https://maulanacreative.net/asia-otasi/
